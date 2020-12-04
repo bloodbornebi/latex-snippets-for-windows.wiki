@@ -7,3 +7,6 @@ This is my personal project turning Gilles Castel's vim LaTeX note-taking set up
 **Getting Started** has some configuration info for using LaTeX in atom.
 
 Each wikipage describes what given file does, so you can decide whether or not you want to use it. For the most part, folders work together.
+
+## Quickstart
+Download `ahk-tools/latexshortcuts.ahk` and run the script.
