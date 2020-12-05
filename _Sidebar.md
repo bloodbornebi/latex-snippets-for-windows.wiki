@@ -1,6 +1,9 @@
 # Getting started
-[See here first](https://github.com/bloodbornebi/latex-snippets-for-windows/wiki/Getting-started)
+[Atom set-up information](https://github.com/bloodbornebi/latex-snippets-for-windows/wiki/Getting-started)
 
-# Atom files
+# Atom files (`atom-tools`)
+[Snippets (`atomsnippets.cson`)](https://github.com/bloodbornebi/latex-snippets-for-windows/wiki/atom-tools-atomsnippets.cson)
+
+[Shortcuts (`keymap.cson`)](https://github.com/bloodbornebi/latex-shortcuts-for-windows/wiki/atom-tools-keympa.cson)
 
 # AutoHotkey files
