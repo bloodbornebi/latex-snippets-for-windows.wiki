@@ -32,9 +32,11 @@ To navigate `]lim`, use space after the first argument (e.g., `x \to \infty`). A
 ## Removed replacements
 There is no document set up shortcut or beginning/ending shortcut because those are easy to make in a typical snippets set up, and pretty common in a text editor anyway, so I didn't want there to be a conflict.
 
-Also, pretty much every replacement that uses regex has been significantly modified or removed. Most notably are automatic sub- and superscripts. The `_` and `]td` replacements still trigger, but not the `a1 -> a_1` style replacements.
+Also, pretty much every replacement that uses regex has been significantly modified or removed. Most notably are automatic sub- and superscripts. The `]td` replacement still triggers, but not the `a1 -> a_1` style replacements. <!-- <sup>[1](#underscore)</sup> -->
 
 # Issues
 It's been fairly bugfree in my testing, but the backspaces and lefts (`{backspace n}` and `{left n}` where `n` is an integer or omitted) might need tweaking depending on how your tabs, etc., are set up. There are also probably some word-boundary edge cases.
 
 Failing to properly complete a shortcut can cause issues, so if something works wrong, hit tab a few times (or escape if you're using vim-mode), and that should fix it.
+
+<!-- <a name="underscore">1</a>: `_` was removed because of issues in v1.1.0-alpha. -->
